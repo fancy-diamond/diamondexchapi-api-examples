@@ -1,0 +1,11 @@
+{
+  "name": "diamondexchapi",
+  "displayName": "Diamond Exch API",
+  "version": "1.0.0",
+  "description": "Teaches Claude the Diamond Exch API: live odds over SSE and REST, fancy, Khado, bookmaker and match-odds prices, and result settlement.",
+  "author": { "name": "The Diamond Exch API team", "url": "https://diamondexchapi.live" },
+  "homepage": "https://docs.diamondexchapi.live",
+  "repository": "https://github.com/fancy-diamond/diamondexchapi-api-examples",
+  "license": "MIT",
+  "keywords": ["odds", "cricket", "sse", "sportsbook", "api"]
+}

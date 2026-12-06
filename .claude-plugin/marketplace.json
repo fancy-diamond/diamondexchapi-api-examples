@@ -1,0 +1,12 @@
+{
+  "name": "diamondexchapi",
+  "description": "Agent skills for the Diamond Exch API",
+  "owner": { "name": "The Diamond Exch API team", "url": "https://diamondexchapi.live" },
+  "plugins": [
+    {
+      "name": "diamondexchapi",
+      "source": "./",
+      "description": "Teaches Claude the Diamond Exch API: live odds over SSE and REST, the four price formats, and result settlement."
+    }
+  ]
+}
