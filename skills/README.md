@@ -30,6 +30,14 @@ To install by hand, copy the `skills/diamondexchapi-api` folder of this reposito
 
 ### Claude Code, as a plugin
 
+In Claude Code 2.1.275 or later, one step:
+
+```
+/plugin install diamondexchapi --marketplace fancy-diamond/diamondexchapi-api-examples
+```
+
+Or from a terminal:
+
 ```bash
 claude plugin marketplace add fancy-diamond/diamondexchapi-api-examples
 claude plugin install diamondexchapi@diamondexchapi
