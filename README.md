@@ -195,7 +195,7 @@ The sandbox, `https://api-sandbox.diamondexchapi.live`, carries real, current ma
 
 | Sandbox limit | Value |
 |---|---|
-| Odds delay | Prices are 60 seconds old. Results are not delayed. |
+| Odds delay | None. Prices and results are real time. |
 | Open streams | 1 at a time |
 | Events per stream | 5, listed by id (`events=ev_a,ev_b`). `events=all` needs a live key. |
 | Requests | 2 per second |
