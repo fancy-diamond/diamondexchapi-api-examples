@@ -301,6 +301,16 @@ In Claude Code you can install it as a plugin instead:
 
 Then ask for what you want, for example "keep live odds for these events in memory from the Diamond Exch API stream, with resume". Details and manual install: [skills/README.md](skills/README.md).
 
+### MCP server
+
+There is also an [MCP server](https://github.com/fancy-diamond/diamondexchapi-mcp) for the same API. It lets Claude, Cursor and other MCP clients search the API reference, look up any endpoint and read live sandbox data while they work. Nothing to install:
+
+```
+claude mcp add --transport http diamondexchapi https://mcp.diamondexchapi.live/mcp
+```
+
+To use your own key, run it locally. Setup for both ways: **https://diamondexchapi.live/mcp**.
+
 ## Get an API key
 
 1. Message us at **https://diamondexchapi.live/telegram** with the server IPs you will call from. Requests are accepted only from addresses on your allowlist.
