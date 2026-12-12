@@ -4,6 +4,8 @@ Working code for the **[Diamond Exch API](https://diamondexchapi.live)**: live *
 
 API reference: **https://docs.diamondexchapi.live** · Website: **https://diamondexchapi.live** · Get a sandbox key: **https://diamondexchapi.live/telegram**
 
+Official SDKs: `npm install diamondexchapi` · `pip install diamondexchapi` ([source](https://github.com/fancy-diamond/diamondexchapi-sdk))
+
 > Diamond Exch API is an independent API provider, not run by or affiliated with Diamond Exchange or Betfair.
 
 ## Contents
@@ -20,6 +22,7 @@ API reference: **https://docs.diamondexchapi.live** · Website: **https://diamon
 - [Sandbox limits](#sandbox-limits)
 - [Errors](#errors)
 - [Running each language](#running-each-language)
+- [Official SDKs](#official-sdks)
 - [OpenAPI spec](#openapi-spec)
 - [Postman collection](#postman-collection)
 - [Use it with Claude, Codex or GitHub Copilot](#use-it-with-claude-codex-or-github-copilot)
@@ -268,6 +271,17 @@ Or plain curl, no scripts:
 curl -s --compressed -H "X-API-Key: $DIAMONDEXCHAPI_KEY" "https://api-sandbox.diamondexchapi.live/v1/events?state=inplay"
 curl -N -H "X-API-Key: $DIAMONDEXCHAPI_KEY" "https://api-sandbox.diamondexchapi.live/v1/stream?events=ev_k9wtucdybikxygkh"
 ```
+
+## Official SDKs
+
+If you would rather not write the HTTP and stream handling yourself, there are official client libraries for Node.js and Python. Both have no dependencies, read your key from `DIAMONDEXCHAPI_KEY`, pick the sandbox or live base URL from the key's prefix, and keep a stream going across drops with `Last-Event-ID`.
+
+```sh
+npm install diamondexchapi     # Node.js 18+, TypeScript types included
+pip install diamondexchapi     # Python 3.9+
+```
+
+Source, docs and every call: https://github.com/fancy-diamond/diamondexchapi-sdk · [npm](https://www.npmjs.com/package/diamondexchapi) · [PyPI](https://pypi.org/project/diamondexchapi/)
 
 ## OpenAPI spec
 
